@@ -15,7 +15,17 @@
 <h3>Final Result</h3>
 <img width="1020" height="518" alt="cloudfunfacts_finalresult" src="https://github.com/user-attachments/assets/807b62ce-fa4d-47cf-a025-7aa96bf53e80" />
 
-
-
-
+<h4>1. Deploy Backend with AWS Lambda + API Gateway</h4>
+<ul>
+  <li><b>AWS Lambda</b>: Create a serverless function to handle the application's backend logic.</li>
+  <li><b>Amazon API Gateway</b>: Create an API endpoint that allows the frontend to communicate with the Lambda function.</li>
+  <li><b>Result</b>: Database for storing facts.</li>
+</ul>
+<h4>2. Enhance with DynamoDB (Store Facts in a Table)</h4>
+<ul>
+  <li><b>Amazon DynamoDB</b>: Create a NoSQL database to store interesting facts.</li>
+  <li>Store facts in a DynamoDB table.</li>
+  <li>Update the Lambda function to retrieve facts from the database.</li>
+  <li><b>Result</b>: cts are stored and can be retrieved whenever users request them.</li>
+</ul>
 
