@@ -15,6 +15,8 @@
 <h3>Final Result</h3>
 <img width="1020" height="518" alt="cloudfunfacts_finalresult" src="https://github.com/user-attachments/assets/807b62ce-fa4d-47cf-a025-7aa96bf53e80" />
 
+<h3>Step-by-Step Explanation of the Project</h3>
+
 <h4>1. Deploy Backend with AWS Lambda + API Gateway</h4>
 <ul>
   <li><b>AWS Lambda</b>: Create a serverless function to handle the application's backend logic.</li>
@@ -27,5 +29,20 @@
   <li>Store facts in a DynamoDB table.</li>
   <li>Update the Lambda function to retrieve facts from the database.</li>
   <li><b>Result</b>: cts are stored and can be retrieved whenever users request them.</li>
+</ul>
+<h4>3. Integrate Amazon Bedrock (GenAI) to Make Facts Witty</h4>
+<ul>
+  <li><b>Amazon Bedrock</b>: Connect a Generative AI model to the backend.</li>
+  <li>Send retrieved facts to the AI model.</li>
+  <li>Ask the model to rewrite the facts in a funny, creative, or witty way.</li>
+  <li><b>Result</b>: Users receive entertaining and AI-enhanced facts instead of plain text.</li>
+</ul>
+<h4>4. Deploy Frontend with AWS Amplify (Display Facts)</h4>
+<ul>
+  <li><b>AWS Amplify</b>: Host and deploy the frontend application.</li>
+  <li>Build a user interface where users can view facts.</li>
+  <li>Connect the frontend to the API Gateway endpoint.</li>
+  <li>Display the facts returned by the backend.</li>
+  <li><b>Result</b>: Users can access the application through a web browser and enjoy witty facts.</li>
 </ul>
 
