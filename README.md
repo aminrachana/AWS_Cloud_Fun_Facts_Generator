@@ -16,6 +16,7 @@
 <img width="1020" height="518" alt="cloudfunfacts_finalresult" src="https://github.com/user-attachments/assets/807b62ce-fa4d-47cf-a025-7aa96bf53e80" />
 
 <h3>Step-by-Step Explanation of the Project</h3>
+<p><b>Note:</b>Have already attached a screenshots of the process steps in a photos folder.</p>
 
 <h4>1. Deploy Backend with AWS Lambda + API Gateway</h4>
 <ul>
