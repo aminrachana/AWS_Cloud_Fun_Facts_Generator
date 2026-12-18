@@ -10,7 +10,9 @@
 </ul>
 
 <h3>Architectural Diagram</h3>
-
 <img width="820" height="470" alt="Screenshot 2026-12-17 at 9 22 25 PM" src="https://github.com/user-attachments/assets/4fbb89d5-bf3b-4af4-a776-261a4354d44e" />
 
-<img src=" " alt="architectural diagram">
+<h3>Final Result</h3>
+https://github.com/user-attachments/assets/ac932964-a08b-4b74-b456-41e99d172ccb
+
+
