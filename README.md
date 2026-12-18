@@ -21,14 +21,14 @@
 <ul>
   <li><b>AWS Lambda</b>: Create a serverless function to handle the application's backend logic.</li>
   <li><b>Amazon API Gateway</b>: Create an API endpoint that allows the frontend to communicate with the Lambda function.</li>
-  <li><b>Result</b>: Database for storing facts.</li>
+  <li><b>Result</b>: The backend can receive requests and return facts without managing a server.</li>
 </ul>
 <h4>2. Enhance with DynamoDB (Store Facts in a Table)</h4>
 <ul>
   <li><b>Amazon DynamoDB</b>: Create a NoSQL database to store interesting facts.</li>
   <li>Store facts in a DynamoDB table.</li>
   <li>Update the Lambda function to retrieve facts from the database.</li>
-  <li><b>Result</b>: cts are stored and can be retrieved whenever users request them.</li>
+  <li><b>Result</b>: Facts are stored and can be retrieved whenever users request them.</li>
 </ul>
 <h4>3. Integrate Amazon Bedrock (GenAI) to Make Facts Witty</h4>
 <ul>
@@ -45,4 +45,8 @@
   <li>Display the facts returned by the backend.</li>
   <li><b>Result</b>: Users can access the application through a web browser and enjoy witty facts.</li>
 </ul>
+
+<h3>Final Outcome</h3>
+<p>This setup reflects how modern applications are built today: serverless-first architecture, API-driven communication, database-backed data storage, and Generative AI integration for added engagement.</p>
+<p>A serverless, AI-powered web application that retrieves interesting facts from DynamoDB, makes them witty using Amazon Bedrock, and displays them through a frontend hosted on AWS Amplify.</p>
 
